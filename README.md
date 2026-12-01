@@ -6,7 +6,7 @@ Most files are sheets, not single frames. Dimensions are multiples of the 32×32
 
 | Folder | Files | Size | Common size |
 | --- | --- | --- | --- |
-| `itens` | 51,897 | 171 MB | 32×32 |
+| `itens` | 52,057 | 171 MB | 32×32 |
 | `effects` | 2,887 | 242 MB | 96×672, 64×864 |
 | `outfits` | 3,999 | 72 MB | 256×192 |
 | `missiles` | 251 | 1.2 MB | 96×96 |
